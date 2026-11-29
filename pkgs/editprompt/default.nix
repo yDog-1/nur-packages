@@ -5,13 +5,13 @@
 }:
 bun2nix.mkDerivation (finalAttrs: {
   pname = "editprompt";
-  version = "2.0.0";
+  version = "2.1.0";
 
   src = fetchFromGitHub {
     owner = "eetann";
     repo = "editprompt";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-GWkMgHx9eZzOXfbuuXRsGxEtm7LKrNkaWKK87dymS40=";
+    hash = "sha256-p3d4//aqdA/ueEjRSNYmGTqjI0eVghFvE3Er24hfTpU=";
   };
 
   bunDeps = bun2nix.fetchBunDeps {
