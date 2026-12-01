@@ -14,11 +14,11 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "modorganizer2-linux-installer";
-  version = "7.1.0+hf1";
+  version = "7.1.1";
 
   src = fetchurl {
     url = "https://github.com/Furglitch/modorganizer2-linux-installer/releases/download/${finalAttrs.version}/mo2-lint";
-    hash = "sha256-M4ZkBq9u5FKEqRa2JpkGWuDwl61A85kARhCZo5cnj4g=";
+    hash = "sha256-WQwhYhez2S7UIuLCxka3UMAy6PWRpXF3lS5kiQvD6Ig=";
   };
 
   dontUnpack = true;
