@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795796314,
-        "narHash": "sha256-OgYFDW/yW+tCEe8grcphNr34R/O9IoV03Bd+7RXDVgc=",
+        "lastModified": 1796160130,
+        "narHash": "sha256-8YLHtr2oyIBtCGhvtwKfq+W2BQWqm0CrTSEK3QoP4QA=",
         "owner": "akitaonrails",
         "repo": "ai-usagebar",
-        "rev": "46a78ed69bc6964cf88012cab3fcdb64e73c1f59",
+        "rev": "60ca59dfa5637ca567523bd11af8a89e510a5fb1",
         "type": "github"
       },
       "original": {
@@ -66,11 +66,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795911899,
-        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
