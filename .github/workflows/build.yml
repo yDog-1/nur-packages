@@ -37,14 +37,14 @@ jobs:
 
       - name: Configure read-only Cachix
         if: github.event_name == 'pull_request'
-        uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866 # v17.1.0
+        uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v17.1.0
         with:
           name: ydog-1-nur
           skipPush: true
 
       - name: Configure Cachix and push results
         if: github.event_name == 'push'
-        uses: cachix/cachix-action@38b082610b782e7e93e209c35fd730d399dee866 # v17.1.0
+        uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v17.1.0
         with:
           name: ydog-1-nur
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
