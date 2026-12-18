@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797465265,
-        "narHash": "sha256-nzEXmtNu3NijbbQzBwmLNRY80pAy/WAcCNQhYj1JVHg=",
+        "lastModified": 1797610693,
+        "narHash": "sha256-1je2OJIBNgi5Rp0/pvicF8U9936DxmGRploaL6pepvo=",
         "owner": "akitaonrails",
         "repo": "ai-usagebar",
-        "rev": "45ac054cf79f5d4fae7d551fe6409728884fd42a",
+        "rev": "2268d4023dd347be6fd1376210694229d2b47979",
         "type": "github"
       },
       "original": {
