@@ -11,13 +11,13 @@
 }:
 buildGoModule rec {
   pname = "ng";
-  version = "0.18.5";
+  version = "0.18.7";
 
   src = fetchFromGitHub {
     owner = "Shougo";
     repo = "ng";
     tag = "v${version}";
-    hash = "sha256-VH8KtA42gtoYvZQwSKde4sTX3YjFHdKyDSDnGyb7jvY=";
+    hash = "sha256-4usLflGj5gp9QD+pdLRXoJsNBVn2j5CyF+txMn/6NXs=";
   };
 
   vendorHash = null;
